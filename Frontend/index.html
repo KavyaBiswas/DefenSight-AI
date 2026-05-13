@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DefenSight AI</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🛰️ DEFENSIGHT AI</h1>
+
+        <p class="subtitle">
+            Real-Time Signal Threat Monitoring System
+        </p>
+
+        <!-- Dashboard Cards -->
+        <div class="dashboard">
+
+            <div class="card">
+                <h2>Current Status</h2>
+                <p id="status">LOADING...</p>
+            </div>
+
+            <div class="card">
+                <h2>Threat Count</h2>
+                <p id="threatCount">0</p>
+            </div>
+
+            <div class="card">
+                <h2>Last Updated</h2>
+                <p id="timestamp">--:--:--</p>
+            </div>
+
+        </div>
+
+        <!-- Chart -->
+        <div class="chart-container">
+            <canvas id="signalChart"></canvas>
+        </div>
+
+        <!-- CSV Upload -->
+        <div class="upload-box">
+
+            <input type="file" id="csvFile">
+
+            <button onclick="uploadCSV()">
+                Upload CSV
+            </button>
+
+        </div>
+
+        <!-- Threat History -->
+        <div class="history-box">
+
+            <h2>Threat History</h2>
+
+            <table id="historyTable">
+
+                <tr>
+                    <th>Time</th>
+                    <th>Status</th>
+                </tr>
+
+            </table>
+
+        </div>
+
+        <!-- Download Report -->
+        <button onclick="downloadReport()">
+            Download Threat Report
+        </button>
+
+    </div>
+
+    <!-- Alert Sound -->
+    <audio id="alertSound" src="alert.mp3"></audio>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
